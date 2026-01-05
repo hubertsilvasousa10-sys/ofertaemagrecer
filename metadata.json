@@ -1,0 +1,7 @@
+{
+  "name": "pagina de vendas emagrecer ",
+  "description": "Uma página de vendas de alta conversão para o e-book Emagrecimento em Casa, incluindo roteiro de VSL e assistente de IA para dúvidas fitness.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
