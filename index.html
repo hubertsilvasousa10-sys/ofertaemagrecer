@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://imgur.com/1C2utv8.png">
     <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Meta Pixel Code -->
+    <!-- Meta Pixel Code (JS Part) -->
     <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -26,9 +26,6 @@
     fbq('init', '832715522936168');
     fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=832715522936168&ev=PageView&noscript=1"
-    /></noscript>
     <!-- End Meta Pixel Code -->
 
     <!-- UTMify Pixel -->
@@ -67,6 +64,11 @@
 </script>
 </head>
 <body class="bg-gray-50 overflow-x-hidden">
+    <!-- Meta Pixel Code (Noscript Part - Correctly placed in Body) -->
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=832715522936168&ev=PageView&noscript=1"
+    /></noscript>
+    
     <div id="root"></div>
     <!-- Entry Point Script -->
     <script type="module" src="index.tsx"></script>
