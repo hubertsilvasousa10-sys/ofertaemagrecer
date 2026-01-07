@@ -16,7 +16,7 @@ export const VSL_SCRIPT: VSLBlock[] = [
   {
     title: "Bloco 3: A Solução (3:00 - 4:30)",
     duration: "1:30",
-    content: "Mas e se eu te dissesse que o segredo para queimar gordura não está em passar horas na esteira, mas sim em uma mentoria com movimentos curtos, intensos e seguros que você pode fazer na sala da sua casa? Apresento a você a 'Mentoria: Emagrecimento em Casa'. Um programa de acompanhamento prático focado em resultados rápidos de 6 dias, projetado para quem quer resultados reais sem depender de aparelhos ou de sair de casa."
+    content: "Mas e se eu te dissesse que o segredo para queimar gordura não está em passar horas na esteira, mas sim em uma mentoria com movimentos curtos, intensos e seguros que você pode fazer na sala da sua casa? Apresento a você a 'Mentoria: Emagrecimento em Casa'. Um programa de acompanhamento prático focado em resultados rápidos de 5 dias, projetado para quem quer resultados reais sem depender de aparelhos ou de sair de casa."
   },
   {
     title: "Bloco 4: Como Funciona & Benefícios (4:30 - 6:00)",
@@ -31,14 +31,14 @@ export const VSL_SCRIPT: VSLBlock[] = [
   {
     title: "Bloco 6: Oferta e CTA Final (7:30 - 10:00)",
     duration: "2:30",
-    content: "Hoje, você tem a chance de entrar para essa mentoria completa, com acesso ao método de choque para os primeiros 6 dias e aos bônus exclusivos, por um investimento menor que um lanche. Por apenas R$ 29,90. É o preço da sua transformação mentorada. E para sua total segurança, eu te dou 7 dias de garantia. Se não sentir que a mentoria é para você, eu devolvo o valor integral. Clique no botão abaixo e garanta sua vaga agora."
+    content: "Hoje, você tem a chance de entrar para essa mentoria completa, com acesso ao método de choque para os primeiros 5 dias e aos bônus exclusivos, por um investimento menor que um lanche. Por apenas R$ 29,90. É o preço da sua transformação mentorada. E para sua total segurança, eu te dou 7 dias de garantia. Se não sentir que a mentoria é para você, eu devolvo o valor integral. Clique no botão abaixo e garanta sua vaga agora."
   }
 ];
 
 export const BONUSES: Bonus[] = [
   {
     title: "Plano Alimentar de Apoio",
-    description: "Um guia de nutrição focado em acelerar os primeiros 6 dias de queima.",
+    description: "Um guia de nutrição focado em acelerar os primeiros 5 dias de queima.",
     value: "R$ 47,00",
     icon: "🍎"
   },
